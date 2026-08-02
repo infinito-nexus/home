@@ -1,0 +1,39 @@
+# Example NGINX server block for the Infinito.Nexus homepage.
+# Serve the `public/` directory as the web root.
+#
+# Created by Alejandro Roman Ibanez (@AlejandroRomanIbanez)
+
+server {
+    listen 443 ssl http2;
+    listen [::]:443 ssl http2;
+    server_name infinito.nexus;
+
+    # ssl_certificate     /etc/letsencrypt/live/infinito.nexus/fullchain.pem;
+    # ssl_certificate_key /etc/letsencrypt/live/infinito.nexus/privkey.pem;
+
+    root /var/www/infinito-homepage/public;
+    index index.html;
+    error_page 404 /404.html;
+
+    # --- security headers ---
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "DENY" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+    add_header Permissions-Policy "camera=(), microphone=(), geolocation=()" always;
+    # The site ships no inline scripts or styles; cdnjs is only needed for
+    # FontAwesome — remove it here once you self-host the icon font.
+    add_header Content-Security-Policy "default-src 'self'; style-src 'self' https://cdnjs.cloudflare.com; font-src 'self' https://cdnjs.cloudflare.com; script-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'" always;
+
+    # --- caching ---
+    location ~* \.(css|js|svg|png|webmanifest)$ {
+        expires 7d;
+        add_header Cache-Control "public";
+    }
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+    gzip on;
+    gzip_types text/html text/css application/javascript image/svg+xml application/manifest+json;
+}

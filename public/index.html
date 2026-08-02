@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infinito.Nexus — Own your digital workplace</title>
+<meta name="description" content="One login for files, meetings, projects, mail, publishing and private AI. A full catalogue of open-source applications on infrastructure you choose and control, with deployment, backups, monitoring and updates handled for you.">
+<link rel="canonical" href="https://infinito.nexus/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f172a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Infinito.Nexus">
+<meta property="og:title" content="Infinito.Nexus — Own your digital workplace">
+<meta property="og:description" content="One login. Every essential application. Infrastructure you control.">
+<meta property="og:url" content="https://infinito.nexus/">
+<meta property="og:image" content="https://infinito.nexus/brand-logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Infinito.Nexus — Own your digital workplace">
+<meta name="twitter:description" content="One login. Every essential application. Infrastructure you control.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="css/main.css">
+<!-- Application icons — self-host to drop the CDN dependency (see README). -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Infinito.Nexus","url":"https://infinito.nexus","logo":"https://infinito.nexus/brand-logo.png","founder":{"@type":"Person","name":"Kevin Veen-Birkenbach"},"address":{"@type":"PostalAddress","streetAddress":"Afrikanische Straße 43","postalCode":"13351","addressLocality":"Berlin","addressCountry":"DE"},"sameAs":["https://s.infinito.nexus/code","https://microblog.infinito.nexus","https://cybermaster.space"]},{"@type":"SoftwareApplication","name":"Infinito.Nexus","applicationCategory":"BusinessApplication","operatingSystem":"Linux","description":"Sovereign digital workplace platform: open-source applications, one identity, automated operations, on infrastructure you control.","url":"https://infinito.nexus/","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","description":"Open-source community edition, self-managed."}}]}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <div class="site-header__left">
+      <a class="brand" href="#top">
+        <span class="brand-logo" aria-hidden="true"><span class="fallback"></span></span>
+        <span class="brand__name">Infinito.Nexus</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <div class="menu-wrap">
+          <button class="nav-btn" type="button" aria-haspopup="true" aria-expanded="false">Platform <span class="caret" aria-hidden="true">▾</span></button>
+          <div class="menu-pop"><div class="menu-panel">
+            <div class="menu-group">
+              <div class="eyebrow">Platform</div>
+              <a href="#platform">Applications</a>
+              <a href="#identity">Identity &amp; access</a>
+              <a href="#operations">Automation &amp; operations</a>
+              <a href="#infrastructure">Architecture</a>
+              <a href="#platform">Private AI</a>
+            </div>
+            <div class="menu-group">
+              <div class="eyebrow">Solutions</div>
+              <a href="#audiences">Organizations</a>
+              <a href="#audiences">Public sector &amp; education</a>
+              <a href="#audiences">Individuals</a>
+              <a href="#trust">Migration</a>
+            </div>
+          </div></div>
+        </div>
+        <div class="menu-wrap">
+          <button class="nav-btn" type="button" aria-haspopup="true" aria-expanded="false">Editions <span class="caret" aria-hidden="true">▾</span></button>
+          <div class="menu-pop"><div class="menu-panel">
+            <div class="menu-group">
+              <div class="eyebrow">Editions</div>
+              <a href="#editions">Community</a>
+              <a href="#editions">Managed</a>
+              <a href="#editions">Partner</a>
+              <a href="#editions">Pricing</a>
+            </div>
+          </div></div>
+        </div>
+        <div class="menu-wrap">
+          <button class="nav-btn" type="button" aria-haspopup="true" aria-expanded="false">Documentation <span class="caret" aria-hidden="true">▾</span></button>
+          <div class="menu-pop"><div class="menu-panel">
+            <div class="menu-group">
+              <div class="eyebrow">Deploy</div>
+              <a href="https://docs.infinito.nexus">Get started</a>
+              <a href="https://docs.infinito.nexus">Own hardware</a>
+              <a href="https://docs.infinito.nexus">Cloud provider</a>
+            </div>
+            <div class="menu-group">
+              <div class="eyebrow">Operate</div>
+              <a href="https://docs.infinito.nexus">Configuration</a>
+              <a href="https://docs.infinito.nexus">Backups &amp; recovery</a>
+              <a href="https://docs.infinito.nexus">Monitoring</a>
+              <a href="#trust">FAQ</a>
+            </div>
+          </div></div>
+        </div>
+        <div class="menu-wrap">
+          <button class="nav-btn" type="button" aria-haspopup="true" aria-expanded="false">Support <span class="caret" aria-hidden="true">▾</span></button>
+          <div class="menu-pop"><div class="menu-panel">
+            <div class="menu-group">
+              <div class="eyebrow">Support</div>
+              <a href="#trust">Overview</a>
+              <a href="https://matrix.infinito.nexus">Community</a>
+              <a href="https://cybermaster.space">Book a call</a>
+            </div>
+          </div></div>
+        </div>
+        <div class="menu-wrap">
+          <button class="nav-btn" type="button" aria-haspopup="true" aria-expanded="false">Company <span class="caret" aria-hidden="true">▾</span></button>
+          <div class="menu-pop"><div class="menu-panel">
+            <div class="menu-group">
+              <div class="eyebrow">Company</div>
+              <a href="#start">About</a>
+              <a href="#start">Vision</a>
+              <a href="#editions">Partners</a>
+              <a href="https://microblog.infinito.nexus">Blog</a>
+              <a href="https://cybermaster.space">Contact</a>
+            </div>
+          </div></div>
+        </div>
+      </nav>
+    </div>
+    <div class="site-header__actions">
+      <button type="button" id="theme-toggle" class="theme-btn" title="Switch theme">☀ light</button>
+      <a class="source-link" href="https://s.infinito.nexus/code">source →</a>
+      <a class="header-cta" href="#start">Get Infinito.Nexus</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero__copy">
+        <p class="kicker">All-in-one sovereign workplace platform</p>
+        <h1>Own your digital workplace.</h1>
+        <p class="hero__tagline">One login. Every essential application. Infrastructure you control.</p>
+        <p class="hero__lead">
+          One login for your files, meetings, projects, mail, publishing and private AI, deployed on
+          infrastructure you choose and control. <span id="hero-app-count">A full catalogue of open-source
+          applications</span> share a single identity layer, and deployment, backups, monitoring and
+          updates are handled for you.
+        </p>
+        <div class="hero__actions">
+          <a href="#start" class="btn btn--solid">Get started</a>
+          <a href="#editions" class="btn btn--outline">See editions</a>
+        </div>
+        <div class="hero__pills">
+          <span class="pill">Open source</span><span class="pill">Self-hosted</span>
+          <span class="pill">EU-hostable</span><span class="pill">Single sign-on</span>
+        </div>
+      </div>
+
+      <!-- Application catalogue showcase (grid rendered by js/main.js from data/catalog.js) -->
+      <div class="catalog" aria-label="Application catalogue">
+        <div class="catalog__head">
+          <div class="eyebrow">Application catalogue</div>
+          <div class="catalog__meta">
+            <span class="catalog__count" id="catalog-count"></span>
+            <a class="catalog__open" id="store-link-top" href="https://infinito.nexus">Open the live desktop →</a>
+          </div>
+        </div>
+        <div class="catalog__chips" id="catalog-chips"></div>
+        <div class="catalog__scroll">
+          <ul class="catalog__grid" id="catalog-grid"></ul>
+          <div class="catalog__empty" id="catalog-empty" hidden></div>
+          <noscript>
+            <div class="catalog__empty">
+              The interactive catalogue needs JavaScript. Browse every application in the
+              <a href="https://infinito.nexus">Infinito.Nexus store</a>.
+            </div>
+          </noscript>
+        </div>
+        <div class="catalog__cta">
+          <a id="store-link-bottom" href="https://infinito.nexus" class="btn btn--outline btn--sm">Browse the applications in the store →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Status quo + at a glance -->
+  <section class="section" aria-labelledby="glance-heading">
+    <div class="container">
+      <div class="card panel">
+        <div class="eyebrow">Where most organisations are today</div>
+        <h2 class="h2">Twelve vendors, twelve account lists, one growing dependency.</h2>
+        <div class="grid grid--180">
+          <div class="card sq-card"><span class="num mono">01</span><span class="title">Too many subscriptions</span><span class="desc">Overlapping tools and per-seat pricing you did not plan for.</span></div>
+          <div class="card sq-card"><span class="num mono">02</span><span class="title">Too many accounts</span><span class="desc">Fragmented permissions, and offboarding that never fully completes.</span></div>
+          <div class="card sq-card"><span class="num mono">03</span><span class="title">Integration that never ends</span><span class="desc">Connectors and exports instead of one coherent platform.</span></div>
+          <div class="card sq-card"><span class="num mono">04</span><span class="title">Growing vendor dependency</span><span class="desc">Pricing, roadmap and data location decided without you.</span></div>
+          <div class="card sq-card"><span class="num mono">05</span><span class="title">No control over your data</span><span class="desc">You cannot say where it lives, or prove it if asked.</span></div>
+        </div>
+        <div class="panel__note">Self-hosting looks like the answer, until you price the work of assembling and maintaining thirty independent applications. That gap is the whole reason we exist.</div>
+      </div>
+
+      <p class="kicker mt-64">Infinito.Nexus at a glance</p>
+      <h2 id="glance-heading" class="h2 h2--narrow">What used to take twelve subscriptions now takes one login.</h2>
+      <div class="grid grid--250">
+        <a class="card link-card" href="#platform">
+          <span class="title">Applications</span>
+          <span class="desc">A full catalogue of vetted open-source apps for collaboration, storage, projects, CRM, publishing, learning and AI. Each one arrives as a module, not a weekend project.</span>
+          <span class="cta">Browse the catalogue →</span>
+        </a>
+        <a class="card link-card" href="#identity">
+          <span class="title">Identity &amp; access</span>
+          <span class="desc">One account per person across every application, backed by LDAP and OIDC through Keycloak. Grant once, revoke once, audit in one place.</span>
+          <span class="cta">How identity works →</span>
+        </a>
+        <a class="card link-card" href="#operations">
+          <span class="title">Automated operations</span>
+          <span class="desc">Reproducible deployment, monitoring, alerting, scheduled backups, tested updates and self-healing. Sovereignty without a night shift.</span>
+          <span class="cta">See what is automated →</span>
+        </a>
+        <a class="card link-card" href="#infrastructure">
+          <span class="title">Deployment freedom</span>
+          <span class="desc">Your data centre, your hardware, a provider you pick, a certified partner, or managed by us. The automation moves with you.</span>
+          <span class="cta">Deployment models →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platform -->
+  <section id="platform" class="section section--wash" aria-labelledby="platform-heading">
+    <div class="container">
+      <p class="kicker">One integrated platform</p>
+      <h2 id="platform-heading" class="h2">Replace the SaaS patchwork with <span class="accent">one platform</span>.</h2>
+      <p class="lead lead--wide">
+        Running a digital workplace today means stitching together a dozen vendors: one for files, one for
+        meetings, one for projects, one for identity, one for the newsletter, each with its own account
+        list, its own contract and its own data-location question. Infinito.Nexus collapses all of that
+        into a single platform. One directory of people, one interface, one backup, one place to look when
+        something needs attention, and one organisation that owns it. Yours.
+      </p>
+      <div class="grid grid--240">
+        <a class="card link-card pillar-card" href="#start">
+          <span class="title">Collaborate</span>
+          <span class="desc">Files, mail, chat, video meetings and community spaces on federated, encrypted foundations.</span>
+          <span class="tags"><span class="tag">Nextcloud</span><span class="tag">Matrix</span><span class="tag">BigBlueButton</span><span class="tag">Mailu</span></span>
+        </a>
+        <a class="card link-card pillar-card" href="#start">
+          <span class="title">Operate the business</span>
+          <span class="desc">Projects, CRM, ERP, accounting, inventory and ticketing, all reading the same directory of people.</span>
+          <span class="tags"><span class="tag">OpenProject</span><span class="tag">EspoCRM</span><span class="tag">Odoo ERP</span><span class="tag">Akaunting</span></span>
+        </a>
+        <a class="card link-card pillar-card" href="#start">
+          <span class="title">Publish and grow</span>
+          <span class="desc">Websites, newsletters, shops, media and federated social presence you can migrate at will.</span>
+          <span class="tags"><span class="tag">WordPress</span><span class="tag">Listmonk</span><span class="tag">Mastodon</span><span class="tag">PeerTube</span></span>
+        </a>
+        <a class="card link-card pillar-card" href="#start">
+          <span class="title">Private AI</span>
+          <span class="desc">Chat and workflow builders against models that never leave your infrastructure.</span>
+          <span class="tags"><span class="tag">Open WebUI</span><span class="tag">Flowise</span><span class="tag">Ollama</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Identity / sovereignty -->
+  <section id="identity" class="section" aria-labelledby="identity-heading">
+    <div class="container split">
+      <div>
+        <p class="kicker">Sovereignty by default</p>
+        <h2 id="identity-heading" class="h2 h2--small">Your data stays where you put it.</h2>
+        <p class="lead">
+          Sovereignty is the default here, not a premium tier. Every service runs inside a boundary you
+          define, every deployment is described in open automation you can read and fork, and every person
+          has exactly one identity you control end to end. There is no vendor console between you and your
+          own servers.
+        </p>
+        <ul class="list">
+          <li><span class="bullet" aria-hidden="true"></span><span class="txt">Every service inside a network boundary you define, on hardware you name.</span></li>
+          <li><span class="bullet" aria-hidden="true"></span><span class="txt">One LDAP directory and OIDC single sign-on across every application.</span></li>
+          <li><span class="bullet" aria-hidden="true"></span><span class="txt">Deployment described in open, versioned automation you can read and fork.</span></li>
+          <li><span class="bullet" aria-hidden="true"></span><span class="txt">Backups encrypted and restore-tested, stored where you choose.</span></li>
+          <li><span class="bullet" aria-hidden="true"></span><span class="txt">No telemetry back to us, and no vendor console between you and your servers.</span></li>
+          <li><span class="bullet" aria-hidden="true"></span><span class="txt">A documented exit: open formats, exportable volumes, transferable automation.</span></li>
+        </ul>
+      </div>
+      <div class="side-panel">
+        <div class="side-panel__stack">
+          <div class="card mini-card">
+            <div class="title">One identity, every application</div>
+            <div class="desc">An LDAP directory plus OIDC single sign-on through Keycloak, so provisioning and offboarding happen once.</div>
+            <div class="tags"><span class="tag">LDAP</span><span class="tag">OIDC</span><span class="tag">Keycloak</span><span class="tag">2FA</span></div>
+          </div>
+          <div class="card mini-card">
+            <div class="title">Where it runs is your decision</div>
+            <div class="desc">The same automation across five operating models, with a documented path between them.</div>
+            <div class="tags"><span class="tag">your DC</span><span class="tag">your cloud</span><span class="tag">partner</span><span class="tag">managed</span></div>
+          </div>
+          <div class="card mini-card">
+            <div class="title">Leaving is a procedure, not a negotiation</div>
+            <div class="desc">Open formats, exportable volumes, and the same automation you would run yourself.</div>
+            <div class="tags"><span class="tag">open formats</span><span class="tag">volume export</span><span class="tag">no lock-in</span></div>
+          </div>
+        </div>
+        <div class="side-panel__caption">One identity, one boundary, one exit path</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Infrastructure -->
+  <section id="infrastructure" class="section section--wash" aria-labelledby="infrastructure-heading">
+    <div class="container split">
+      <div class="side-panel side-panel--surface">
+        <div class="eyebrow">Where it can run</div>
+        <div class="side-panel__stack side-panel__stack--tight">
+          <div class="card deploy-card">
+            <div class="title">Your own data centre</div>
+            <div class="desc">Bare metal or your existing hypervisor, inside your network boundary.</div>
+            <div class="tags"><span class="tag">bare metal</span><span class="tag">VMware</span><span class="tag">Proxmox</span></div>
+          </div>
+          <div class="card deploy-card">
+            <div class="title">A cloud provider you choose</div>
+            <div class="desc">European or otherwise. Portability is a property of the platform, not a promise.</div>
+            <div class="tags"><span class="tag">Hetzner</span><span class="tag">OVH</span><span class="tag">AWS</span><span class="tag">your own</span></div>
+          </div>
+          <div class="card deploy-card">
+            <div class="title">A certified partner</div>
+            <div class="desc">A regional provider you already trust operates it under contract.</div>
+            <div class="tags"><span class="tag">hosting</span><span class="tag">MSP</span><span class="tag">integrator</span></div>
+          </div>
+          <div class="card deploy-card">
+            <div class="title">Managed by Infinito.Nexus</div>
+            <div class="desc">We deploy and run it in the region you name. Fastest path to production.</div>
+            <div class="tags"><span class="tag">EU regions</span><span class="tag">SLA</span><span class="tag">migration</span></div>
+          </div>
+        </div>
+        <div class="side-panel__caption">One automation, four operating models, a documented path between them</div>
+      </div>
+      <div>
+        <p class="kicker">Fits the stack you already run</p>
+        <h2 id="infrastructure-heading" class="h2 h2--small">A platform that adapts to your environment.</h2>
+        <p class="lead">
+          From one server for a fifteen-person association to a multi-tenant platform on a hosting
+          provider's fleet, Infinito.Nexus fits the infrastructure, directory and domains you already
+          have instead of asking you to replace them.
+        </p>
+        <ul class="list">
+          <li><span class="bullet" aria-hidden="true"></span><span class="txt">Deploy to bare metal, your own hypervisor, or a provider you already use.</span></li>
+          <li><span class="bullet" aria-hidden="true"></span><span class="txt">Bring your existing domains, or buy them inside the platform.</span></li>
+          <li><span class="bullet" aria-hidden="true"></span><span class="txt">Connect an existing LDAP or identity provider instead of starting fresh.</span></li>
+          <li><span class="bullet" aria-hidden="true"></span><span class="txt">Docker-based services orchestrated with Ansible, so nothing bespoke to learn.</span></li>
+          <li><span class="bullet" aria-hidden="true"></span><span class="txt">Per-application maturity status, so you know what is production-ready.</span></li>
+          <li><span class="bullet" aria-hidden="true"></span><span class="txt">The full configuration in plain, versioned files, ready for your own CI.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Operations -->
+  <section id="operations" class="section" aria-labelledby="operations-heading">
+    <div class="container">
+      <div class="narrow-70">
+        <p class="kicker">Operations</p>
+        <h2 id="operations-heading" class="h2 h2--small">Backups, updates and monitoring are part of the product.</h2>
+        <p class="lead">
+          Most self-hosted stacks fail on the second Tuesday, not on day one. The operational work that
+          decides whether sovereignty survives contact with reality ships inside the platform: automated,
+          documented and inspectable.
+        </p>
+      </div>
+      <div class="grid grid--240">
+        <div class="card ops-card"><span class="eyebrow">Deployment</span><span class="title">Reproducible, not remembered</span><span class="desc">The same automation produces the same stack every time, on any target.</span></div>
+        <div class="card ops-card"><span class="eyebrow">Updates</span><span class="title">Staged and tested</span><span class="desc">Versioned releases roll out per service, so an upgrade cannot quietly break an integration.</span></div>
+        <div class="card ops-card"><span class="eyebrow">Backups</span><span class="title">Scheduled and restored</span><span class="desc">Automated snapshots with documented, rehearsed recovery, not just a cron job.</span></div>
+        <div class="card ops-card"><span class="eyebrow">Monitoring</span><span class="title">Alerts that reach a human</span><span class="desc">Health, capacity and certificate expiry watched across every service and host.</span></div>
+        <div class="card ops-card"><span class="eyebrow">Healing</span><span class="title">Cleanup and self-repair</span><span class="desc">Routine maintenance, log rotation and service recovery run without a ticket.</span></div>
+        <div class="card ops-card"><span class="eyebrow">Audit</span><span class="title">Who did what, and when</span><span class="desc">Privileged actions and access changes recorded in one place across all applications.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Audiences -->
+  <section id="audiences" class="section section--wash" aria-labelledby="audiences-heading">
+    <div class="container">
+      <p class="kicker">Built for</p>
+      <h2 id="audiences-heading" class="h2 h2--narrow">Five ways in, one platform.</h2>
+      <div class="grid grid--260">
+        <a class="card link-card aud-card" href="#start">
+          <span class="eyebrow">Primary</span><span class="title">Sovereign IT leaders</span>
+          <span class="desc">Cut a dozen SaaS contracts down to one platform, with predictable costs and a named operator.</span>
+          <span class="cta cta--strong">Plan your infrastructure →</span>
+        </a>
+        <a class="card link-card aud-card" href="#start">
+          <span class="eyebrow">Technical validator</span><span class="title">Sysadmins and DevOps</span>
+          <span class="desc">Read the inventory, override the defaults, deploy to your own provider. Nothing opaque.</span>
+          <span class="cta cta--strong">Explore the architecture →</span>
+        </a>
+        <a class="card link-card aud-card" href="#start">
+          <span class="eyebrow">Public sector</span><span class="title">Institutions and education</span>
+          <span class="desc">EU-hostable, procurement-friendly, introduced service by service with training and support.</span>
+          <span class="cta cta--strong">Request a pilot →</span>
+        </a>
+        <a class="card link-card aud-card" href="#start">
+          <span class="eyebrow">Individuals</span><span class="title">Freelancers and small teams</span>
+          <span class="desc">One account for your digital life, as easy as the SaaS you use today, with no server to run.</span>
+          <span class="cta cta--strong">Try Infinito.Nexus →</span>
+        </a>
+        <a class="card link-card aud-card" href="#start">
+          <span class="eyebrow">Partners</span><span class="title">Hosting and integration</span>
+          <span class="desc">Turn infrastructure into a complete sovereign workplace, white-labelled on your own brand and billing.</span>
+          <span class="cta cta--strong">Become a partner →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust / FAQ -->
+  <section id="trust" class="section" aria-labelledby="trust-heading">
+    <div class="container">
+      <div class="narrow-64">
+        <p class="kicker">Before you commit</p>
+        <h2 id="trust-heading" class="h2 h2--small">The questions that decide this, answered here.</h2>
+        <p class="lead">
+          Sovereignty fails on operations, not on ideology. These are the questions your IT lead, your
+          administrator and your procurement office will ask, in the order they ask them.
+        </p>
+      </div>
+      <div class="grid grid--280">
+        <div class="card faq-card"><span class="q">Who supports it when something breaks?</span><span class="a">Infinito.Nexus, a certified partner, or your own team. Every deployment has a named operator and an agreed response time before it goes live.</span></div>
+        <div class="card faq-card"><span class="q">Can we migrate from what we run today?</span><span class="a">Service by service. Files first, then identity, then the rest at your pace. Both systems run side by side during the move.</span></div>
+        <div class="card faq-card"><span class="q">Is it secure enough for our organisation?</span><span class="a">Central identity with LDAP and OIDC, isolated services, managed secrets, encrypted and restore-tested backups, and audited privileged access.</span></div>
+        <div class="card faq-card"><span class="q">Which components are production-ready?</span><span class="a">Each application carries an explicit maturity status: stable, beta, alpha or deprecated. Nothing is presented as ready when it is not.</span></div>
+        <div class="card faq-card"><span class="q">Can it run in a European data centre?</span><span class="a">Yes, or in your own. You name the region and the provider, and the automation deploys there unchanged.</span></div>
+        <div class="card faq-card"><span class="q">Do we need internal expertise?</span><span class="a">Not for the managed edition. For self-managed you need a Linux-comfortable administrator, and the documentation assumes exactly that.</span></div>
+        <div class="card faq-card"><span class="q">Can we introduce it gradually?</span><span class="a">Start with one service and one team. The identity layer means later additions join the same accounts rather than creating new ones.</span></div>
+        <div class="card faq-card"><span class="q">What happens to our data if we leave?</span><span class="a">Open formats, exportable volumes and the same open automation you would run yourself. Leaving is a procedure, not a negotiation.</span></div>
+      </div>
+      <div class="section__foot">
+        Still unanswered? <a href="https://cybermaster.space">Book a call with us</a>, or read the
+        <a href="https://docs.infinito.nexus">operations documentation</a> in full.
+      </div>
+    </div>
+  </section>
+
+  <!-- Editions -->
+  <section id="editions" class="section section--wash" aria-labelledby="editions-heading">
+    <div class="container">
+      <p class="kicker">Editions</p>
+      <h2 id="editions-heading" class="h2">Run it yourself, or let someone run it for you.</h2>
+      <div class="grid grid--280 editions-grid">
+
+        <div class="card edition">
+          <div class="eyebrow">Community</div>
+          <div class="edition__name">Self-managed</div>
+          <div class="edition__desc">The whole catalogue and the whole automation, open source, on your own hardware. No licence fee, no seat count, no phone-home.</div>
+          <div class="edition__features">
+            <div class="feature-row"><span class="bullet bullet--muted"></span><span>Full application catalogue</span></div>
+            <div class="feature-row"><span class="bullet bullet--muted"></span><span>Community support and docs</span></div>
+            <div class="feature-row"><span class="bullet bullet--muted"></span><span>Operated by your own team</span></div>
+          </div>
+          <a href="https://docs.infinito.nexus" class="btn btn--outline btn--sm btn--ghost">Read the docs</a>
+        </div>
+
+        <div class="edition edition--invert">
+          <div class="edition__head">
+            <span class="edition__label">Managed</span>
+            <span class="edition__badge">most chosen</span>
+          </div>
+          <div class="edition__name" id="managed-price">Per user, per month</div>
+          <div class="price-note" id="managed-price-note" hidden>per user / month, from the store catalogue</div>
+          <div class="edition__desc">We deploy and operate the platform in the region you name, on infrastructure that stays yours on paper and in practice.</div>
+          <div class="edition__features">
+            <div class="feature-row"><span class="bullet"></span><span>Backups, updates, monitoring</span></div>
+            <div class="feature-row"><span class="bullet"></span><span>Named support and response times</span></div>
+            <div class="feature-row"><span class="bullet"></span><span>Migration from your current SaaS</span></div>
+          </div>
+          <a href="#start" class="btn btn--sm btn--accent">Plan your infrastructure</a>
+        </div>
+
+        <div class="card edition">
+          <div class="eyebrow">Partner</div>
+          <div class="edition__name">White-label</div>
+          <div class="edition__desc">Hosting providers, integrators and managed-service providers offer the complete workplace on their own infrastructure, brand and billing.</div>
+          <div class="edition__features">
+            <div class="feature-row"><span class="bullet bullet--muted"></span><span>Multi-tenant provisioning</span></div>
+            <div class="feature-row"><span class="bullet bullet--muted"></span><span>Your brand, your customer</span></div>
+            <div class="feature-row"><span class="bullet bullet--muted"></span><span>Recurring service revenue</span></div>
+          </div>
+          <a href="#start" class="btn btn--outline btn--sm btn--ghost">Become a partner</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="start" class="section" aria-labelledby="start-heading">
+    <div class="container cta-block">
+      <p class="kicker">Get started</p>
+      <h2 id="start-heading" class="h2 h2--center">Deploy your sovereign workplace today.</h2>
+      <p class="lead">
+        Start with a pilot, migrate one service at a time, or design the whole thing with us. Browsing the
+        catalogue needs no account.
+      </p>
+      <div class="cta-block__actions">
+        <a id="store-link-cta" href="https://infinito.nexus" class="btn btn--solid">Open the store</a>
+        <a href="https://cybermaster.space" class="btn btn--outline">Book a call</a>
+      </div>
+      <div class="cta-block__note">
+        Partner or investor? <a href="#editions">Read the company vision</a> or <a href="#editions">become an infrastructure partner</a>.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <div class="site-footer__brand-row">
+        <span class="brand-logo brand-logo--sm" aria-hidden="true"><span class="fallback"></span></span>
+        <span class="site-footer__name">Infinito.Nexus</span>
+      </div>
+      <address>Afrikanische Straße 43<br>13351 Berlin, Germany</address>
+      <div class="site-footer__social">
+        <a class="dim" href="https://s.infinito.nexus/code">code</a>
+        <a class="dim" href="https://microblog.infinito.nexus">mastodon</a>
+        <a class="dim" href="https://matrix.infinito.nexus">matrix</a>
+        <a class="dim" href="https://newsletter.infinito.nexus/subscription/form">newsletter</a>
+      </div>
+    </div>
+    <nav class="site-footer__col" aria-label="Footer: Platform">
+      <span class="site-footer__col-title">Platform</span>
+      <a href="#platform">Applications</a>
+      <a href="#identity">Identity &amp; access</a>
+      <a href="#operations">Operations</a>
+      <a href="#infrastructure">Architecture</a>
+    </nav>
+    <nav class="site-footer__col" aria-label="Footer: Editions">
+      <span class="site-footer__col-title">Editions</span>
+      <a href="#editions">Community</a>
+      <a href="#editions">Managed</a>
+      <a href="#editions">Partner</a>
+      <a href="#editions">Pricing</a>
+    </nav>
+    <nav class="site-footer__col" aria-label="Footer: Solutions">
+      <span class="site-footer__col-title">Solutions</span>
+      <a href="#audiences">Organizations</a>
+      <a href="#audiences">Public sector</a>
+      <a href="#audiences">Individuals</a>
+      <a href="#trust">Migration</a>
+    </nav>
+    <nav class="site-footer__col" aria-label="Footer: Company">
+      <span class="site-footer__col-title">Company</span>
+      <a href="#start">About</a>
+      <a href="https://microblog.infinito.nexus">Blog</a>
+      <a href="#trust">Support</a>
+      <a href="https://cybermaster.space">Contact</a>
+    </nav>
+  </div>
+  <div class="container site-footer__bottom">
+    <span>© <span id="footer-year">2026</span> Infinito.Nexus by Kevin Veen-Birkenbach. Empowering a sovereign digital future.</span>
+    <a class="dim" href="https://html.infinito.nexus/imprint.html">Imprint</a>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="data/catalog.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
