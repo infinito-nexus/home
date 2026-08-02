@@ -1,0 +1,16 @@
+{
+  "name": "Infinito.Nexus",
+  "short_name": "Infinito",
+  "description": "Own your digital workplace. One login. Every essential application. Infrastructure you control.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
